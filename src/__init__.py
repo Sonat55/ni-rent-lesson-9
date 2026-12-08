@@ -1,0 +1,1 @@
+"""Apartment rental management package."""
